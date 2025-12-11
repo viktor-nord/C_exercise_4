@@ -1,0 +1,14 @@
+C:\Users\KarlssonVik\projects\c#\exercise4\obj\Debug\net10.0\exercise4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KarlssonVik\projects\c#\exercise4\obj\Debug\net10.0\exercise4.AssemblyInfoInputs.cache
+C:\Users\KarlssonVik\projects\c#\exercise4\obj\Debug\net10.0\exercise4.AssemblyInfo.cs
+C:\Users\KarlssonVik\projects\c#\exercise4\obj\Debug\net10.0\exercise4.csproj.CoreCompileInputs.cache
+C:\Users\KarlssonVik\projects\c#\exercise4\bin\Debug\net10.0\exercise4.exe
+C:\Users\KarlssonVik\projects\c#\exercise4\bin\Debug\net10.0\exercise4.deps.json
+C:\Users\KarlssonVik\projects\c#\exercise4\bin\Debug\net10.0\exercise4.runtimeconfig.json
+C:\Users\KarlssonVik\projects\c#\exercise4\bin\Debug\net10.0\exercise4.dll
+C:\Users\KarlssonVik\projects\c#\exercise4\bin\Debug\net10.0\exercise4.pdb
+C:\Users\KarlssonVik\projects\c#\exercise4\obj\Debug\net10.0\exercise4.dll
+C:\Users\KarlssonVik\projects\c#\exercise4\obj\Debug\net10.0\refint\exercise4.dll
+C:\Users\KarlssonVik\projects\c#\exercise4\obj\Debug\net10.0\exercise4.pdb
+C:\Users\KarlssonVik\projects\c#\exercise4\obj\Debug\net10.0\exercise4.genruntimeconfig.cache
+C:\Users\KarlssonVik\projects\c#\exercise4\obj\Debug\net10.0\ref\exercise4.dll
